@@ -1,5 +1,4 @@
-## Welcome to the Python-Projects Wiki!
-
+## Home
 ### Introduction
 
 Welcome to the Python-Projects wiki! This wiki serves as a central hub for documentation related to the Python-Projects repository. Here, you'll find information about the various projects included in the repository, their features, installation instructions, usage guidelines, and more.
