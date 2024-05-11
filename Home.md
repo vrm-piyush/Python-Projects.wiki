@@ -29,5 +29,3 @@ The Python-Projects repository is a collection of Python projects covering vario
 ### Get Started
 
 Ready to explore the Python-Projects repository? Start by browsing the list of projects and selecting one that interests you. Follow the installation and usage instructions provided in the wiki to get started with the project of your choice. Happy coding!
-
-Feel free to reach out if you have any questions or need further assistance. Happy documenting!
