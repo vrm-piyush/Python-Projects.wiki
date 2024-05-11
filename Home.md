@@ -6,7 +6,7 @@ Welcome to the Python-Projects wiki! This wiki serves as a central hub for docum
 
 ### Navigation
 
-- [Home](Home): Navigate back to the main page of the wiki.
+- [Home](https://github.com/vrm-piyush/Python-Projects/wiki): Navigate back to the main page of the wiki.
 - [Projects](Projects): Explore the list of projects available in the Python-Projects repository.
 - [Installation Guide](Installation-Guide): Learn how to install and set up the projects on your local machine.
 - [Usage Instructions](Usage-Instructions): Find detailed instructions on how to use each project effectively.
