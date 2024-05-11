@@ -1,5 +1,3 @@
-# Project List
-
 Welcome to the Project List page of the Python-Projects wiki! This page provides an overview of all the projects available in the Python-Projects repository, along with brief descriptions of each project.
 
 ## List of Projects
