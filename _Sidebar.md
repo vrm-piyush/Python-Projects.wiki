@@ -1,4 +1,4 @@
-## [Home](link-to-home-page)
+## [Home](https://github.com/vrm-piyush/Python-Projects/wiki)
 ## [Project List](link-to-project-list-page)
 ## [Contribution Guidelines](link-to-contribution-guidelines-page)
 ## [Security Policy](link-to-security-policy-page)
